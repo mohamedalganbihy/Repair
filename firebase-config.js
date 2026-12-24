@@ -1,9 +1,14 @@
 /*
-  إعداد قاعدة البيانات الحالية.
-  لا تضع Service Account أو مفاتيح خاصة هنا.
-  التطبيق يستخدم Firebase Realtime Database REST API.
+  ضع إعدادات Firebase الخاصة بمشروعك repairshop-e2483 هنا.
+  انسخ firebaseConfig من Firebase Console > Project settings > Your apps.
+  لا تضع كلمة مرور أو مفتاح خدمة (Service Account) في هذا الملف.
 */
-window.APP_CONFIG = {
+window.firebaseConfig = {
+  apiKey: "ضع_apiKey_هنا",
+  authDomain: "repairshop-e2483.firebaseapp.com",
   databaseURL: "https://repairshop-e2483-default-rtdb.firebaseio.com",
-  rootPath: "data"
+  projectId: "repairshop-e2483",
+  storageBucket: "repairshop-e2483.appspot.com",
+  messagingSenderId: "ضع_messagingSenderId_هنا",
+  appId: "ضع_appId_هنا"
 };
